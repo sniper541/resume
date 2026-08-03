@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Проекты — Михаил Талызин</title>
     <meta name="description" content="Портфолио проектов Михаила Талызина: web-панель, сайты, Telegram-боты и инфраструктурные инструменты.">
-    <link rel="stylesheet" href="style.css?v=6">
+    <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
     <header class="topbar">
@@ -33,7 +33,7 @@
 
         <section class="project-grid" aria-label="Список проектов">
             <article class="project-card featured">
-                <a class="screenshot-link" href="img/scripts-panel.png" target="_blank" rel="noreferrer" aria-label="Открыть полный скриншот scripts.sniper541.ru"><img src="img/scripts-panel.png?v=6" alt="Административная панель scripts.sniper541.ru" loading="eager" decoding="async" fetchpriority="high"><span>Открыть полный скрин</span></a>
+                <a class="screenshot-link" href="img/scripts-panel.png" target="_blank" rel="noreferrer" aria-label="Открыть полный скриншот scripts.sniper541.ru"><img src="img/scripts-panel-card.webp?v=1" alt="Административная панель scripts.sniper541.ru" loading="eager" decoding="async" fetchpriority="high"><span>Открыть полный скрин</span></a>
                 <div>
                     <span class="tag">Private DevOps panel</span>
                     <h2>scripts.sniper541.ru</h2>
@@ -48,17 +48,32 @@
             </article>
 
             <article class="project-card">
-                <img src="img/dacha-home.jpg" alt="Сайт Любимая дача" loading="lazy" decoding="async">
+                <img class="project-image-contain" src="img/translite-bot-card.webp?v=1" alt="Telegram-бот translite" loading="lazy" decoding="async">
+                <div>
+                    <span class="tag">Telegram bot</span>
+                    <h2>translite bot</h2>
+                    <p data-ru="Telegram-бот для повседневных задач и обучения: переводит текст с английского на русский и обратно, скачивает видео и публикации из интернета, а также присылает случайные вопросы для подготовки к DevOps-собеседованиям." data-en="Telegram bot for daily tasks and learning: translates English/Russian text both ways, downloads videos and posts from the internet, and sends random DevOps interview questions.">Telegram-бот для повседневных задач и обучения: переводит текст с английского на русский и обратно, скачивает видео и публикации из интернета, а также присылает случайные вопросы для подготовки к DevOps-собеседованиям.</p>
+                    <ul>
+                        <li>Python Telegram bot</li>
+                        <li>video download helpers</li>
+                        <li>translation + DevOps quiz</li>
+                    </ul>
+                    <a class="btn disabled" aria-disabled="true" data-ru="Бот приватный" data-en="Private bot">Бот приватный</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="img/dacha-home-card.webp?v=1" alt="Актуальный скрин сайта Любимая дача" loading="lazy" decoding="async">
                 <div>
                     <span class="tag">Public website</span>
                     <h2 data-ru="Любимая дача" data-en="Lyubimaya Dacha">Любимая дача</h2>
-                    <p data-ru="Адаптивный сайт гостевых домиков: первый экран, галереи, светлая/тёмная тема, карточки услуг, отзывы и переход к бронированию." data-en="Responsive guest house website: hero section, galleries, light/dark theme, service cards, reviews and WhatsApp booking link.">Адаптивный сайт гостевых домиков: первый экран, галереи, светлая/тёмная тема, карточки услуг, отзывы и переход к бронированию.</p>
+                    <p data-ru="Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, галереи WebP, информация о заезде и выезде, FAQ, отзывы, контакты и переход к бронированию в WhatsApp." data-en="Public responsive website for guest houses in Adygea: modern hero section, WebP galleries, check-in/check-out info, FAQ, reviews, contacts and WhatsApp booking flow.">Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, галереи WebP, информация о заезде и выезде, FAQ, отзывы, контакты и переход к бронированию в WhatsApp.</p>
                     <ul>
                         <li>HTML/CSS/JavaScript</li>
-                        <li>Swiper galleries</li>
+                        <li>optimized WebP galleries</li>
                         <li>Nginx + HTTPS</li>
                     </ul>
-                    <a class="btn" href="https://dacha.sniper541.ru/" target="_blank" rel="noreferrer" data-ru="Открыть сайт" data-en="Open website">Открыть сайт</a>
+                    <a class="btn" href="https://dacha.sniper541.com/" target="_blank" rel="noreferrer" data-ru="Открыть сайт" data-en="Open website">Открыть сайт</a>
                 </div>
             </article>
         </section>

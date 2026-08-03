@@ -557,3 +557,124 @@ li + li { margin-top: 7px; }
     min-height: 0;
     object-fit: contain;
 }
+
+
+/* Project image fit v7 */
+.project-image-contain {
+    object-fit: contain !important;
+    padding: 18px;
+    background: #0b1322;
+}
+
+/* Projects cards redesign v8 */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+    margin-top: 22px;
+}
+
+.project-card,
+.project-card.featured {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: linear-gradient(180deg, rgba(16, 27, 45, .92), rgba(12, 22, 38, .92));
+    box-shadow: 0 22px 70px rgba(0, 0, 0, .24);
+}
+
+.project-card.featured {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1.15fr) minmax(340px, .85fr);
+    grid-template-rows: none;
+}
+
+.project-card img,
+.project-card.featured .screenshot-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top center;
+    background: #0b1322;
+}
+
+.project-card.featured .screenshot-link img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-image-contain {
+    object-fit: contain !important;
+    padding: 14px;
+}
+
+.project-card > div {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(20px, 3vw, 28px);
+}
+
+.project-card h2 {
+    margin-bottom: 12px;
+    font-size: clamp(28px, 4vw, 44px);
+    letter-spacing: -0.04em;
+}
+
+.project-card p {
+    color: var(--muted);
+    line-height: 1.62;
+}
+
+.project-card ul {
+    margin: 12px 0 0;
+}
+
+.project-card .btn,
+.project-actions {
+    margin-top: auto;
+}
+
+.screenshot-link {
+    min-height: 100%;
+    background: #0b1322;
+}
+
+.screenshot-link span {
+    opacity: 1;
+    transform: none;
+    border-radius: 999px;
+    background: rgba(8, 17, 31, .78);
+}
+
+@media (max-width: 920px) {
+    .project-grid,
+    .project-card.featured {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card.featured .screenshot-link img {
+        height: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .project-grid {
+        gap: 16px;
+    }
+
+    .project-card,
+    .project-card.featured {
+        border-radius: 14px;
+    }
+
+    .project-card > div {
+        padding: 18px;
+    }
+}
