@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Проекты — Михаил Талызин</title>
-    <meta name="description" content="Портфолио проектов Михаила Талызина: web-панель, сайты, Telegram-боты и инфраструктурные инструменты.">
-    <link rel="stylesheet" href="style.css?v=8">
+    <meta name="description" content="Кейсы Михаила Талызина: DevOps-панель, Telegram-бот, публичный сайт гостевых домиков.">
+    <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
     <header class="topbar">
@@ -25,10 +25,10 @@
     <main>
         <section class="hero compact-hero">
             <div>
-                <span class="eyebrow">Portfolio</span>
-                <h1 data-ru="Проекты и web-инструменты" data-en="Projects and web tools">Проекты и web-инструменты</h1>
+                <span class="eyebrow">Portfolio cases</span>
+                <h1 data-ru="Проекты как практические кейсы" data-en="Projects as practical cases">Проекты как практические кейсы</h1>
             </div>
-            <p data-ru="Ниже — несколько проектов для портфолио: приватная DevOps-панель, публичный сайт гостевых домиков и web-инструменты для управления данными." data-en="A small portfolio collection: a private DevOps panel, a public guest house website and web tools for data management.">Ниже — несколько проектов для портфолио: приватная DevOps-панель, публичный сайт гостевых домиков и web-инструменты для управления данными.</p>
+            <p data-ru="Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-бота и публичного сайта." data-en="Not just a link list: each project shows the task, implementation and technical value — from a private DevOps panel to a Telegram bot and a public website.">Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-бота и публичного сайта.</p>
         </section>
 
         <section class="project-grid" aria-label="Список проектов">
@@ -37,12 +37,12 @@
                 <div>
                     <span class="tag">Private DevOps panel</span>
                     <h2>scripts.sniper541.ru</h2>
-                    <p data-ru="Приватная web-панель для управления проектами, git-операциями, systemd-сервисами, nginx/php-fpm и web-меню Telegram-ботов." data-en="Private web panel for managing projects, git operations, systemd services, nginx/php-fpm and Telegram bot web menus.">Приватная web-панель для управления проектами, git-операциями, systemd-сервисами, nginx/php-fpm и web-меню Telegram-ботов.</p>
-                    <ul>
-                        <li>PHP + JavaScript</li>
-                        <li>systemd, nginx, git</li>
-                        <li>CSRF, whitelist actions</li>
-                    </ul>
+                    <p data-ru="Приватная web-панель для управления личной инфраструктурой: проекты, git-операции, systemd-сервисы, nginx/php-fpm и web-меню Telegram-ботов." data-en="Private web panel for personal infrastructure management: projects, git operations, systemd services, nginx/php-fpm and Telegram bot web menus.">Приватная web-панель для управления личной инфраструктурой: проекты, git-операции, systemd-сервисы, nginx/php-fpm и web-меню Telegram-ботов.</p>
+                    <dl class="case-list">
+                        <div><dt>Задача</dt><dd>Собрать единое место для операций без ручного SSH на каждый проект.</dd></div>
+                        <div><dt>Сделано</dt><dd>Whitelist-actions, CSRF, git status/push, service status/restart/logs, nginx/php-fpm tools.</dd></div>
+                        <div><dt>Стек</dt><dd>PHP, JavaScript, systemd, nginx, git</dd></div>
+                    </dl>
                     <div class="project-actions"><a class="btn" href="img/scripts-panel.png" target="_blank" rel="noreferrer" data-ru="Открыть полный скрин" data-en="Open full screenshot">Открыть полный скрин</a><a class="btn disabled" aria-disabled="true" data-ru="Код приватный" data-en="Private code">Код приватный</a></div>
                 </div>
             </article>
@@ -52,12 +52,11 @@
                 <div>
                     <span class="tag">Telegram bot</span>
                     <h2>translite bot</h2>
-                    <p data-ru="Telegram-бот для повседневных задач и обучения: переводит текст с английского на русский и обратно, скачивает видео и публикации из интернета, а также присылает случайные вопросы для подготовки к DevOps-собеседованиям." data-en="Telegram bot for daily tasks and learning: translates English/Russian text both ways, downloads videos and posts from the internet, and sends random DevOps interview questions.">Telegram-бот для повседневных задач и обучения: переводит текст с английского на русский и обратно, скачивает видео и публикации из интернета, а также присылает случайные вопросы для подготовки к DevOps-собеседованиям.</p>
-                    <ul>
-                        <li>Python Telegram bot</li>
-                        <li>video download helpers</li>
-                        <li>translation + DevOps quiz</li>
-                    </ul>
+                    <p data-ru="Telegram-бот для повседневных задач и обучения: перевод текста, скачивание видео/публикаций и вопросы для подготовки к DevOps-собеседованиям." data-en="Telegram bot for daily tasks and learning: translation, downloading videos/posts and DevOps interview questions.">Telegram-бот для повседневных задач и обучения: перевод текста, скачивание видео/публикаций и вопросы для подготовки к DevOps-собеседованиям.</p>
+                    <dl class="case-list">
+                        <div><dt>Функции</dt><dd>RU↔EN перевод, YouTube/Shorts/Reels downloads, DevOps quiz.</dd></div>
+                        <div><dt>Стек</dt><dd>Python, Telegram Bot API, download helpers</dd></div>
+                    </dl>
                     <a class="btn disabled" aria-disabled="true" data-ru="Бот приватный" data-en="Private bot">Бот приватный</a>
                 </div>
             </article>
@@ -67,12 +66,11 @@
                 <div>
                     <span class="tag">Public website</span>
                     <h2 data-ru="Любимая дача" data-en="Lyubimaya Dacha">Любимая дача</h2>
-                    <p data-ru="Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, галереи WebP, информация о заезде и выезде, FAQ, отзывы, контакты и переход к бронированию в WhatsApp." data-en="Public responsive website for guest houses in Adygea: modern hero section, WebP galleries, check-in/check-out info, FAQ, reviews, contacts and WhatsApp booking flow.">Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, галереи WebP, информация о заезде и выезде, FAQ, отзывы, контакты и переход к бронированию в WhatsApp.</p>
-                    <ul>
-                        <li>HTML/CSS/JavaScript</li>
-                        <li>optimized WebP galleries</li>
-                        <li>Nginx + HTTPS</li>
-                    </ul>
+                    <p data-ru="Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, WebP-галереи, информация о заезде/выезде, FAQ, отзывы и WhatsApp-бронирование." data-en="Public responsive website for guest houses in Adygea: modern hero, WebP galleries, check-in/check-out info, FAQ, reviews and WhatsApp booking.">Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, WebP-галереи, информация о заезде/выезде, FAQ, отзывы и WhatsApp-бронирование.</p>
+                    <dl class="case-list">
+                        <div><dt>Сделано</dt><dd>Редизайн, адаптив, оптимизация изображений, чистая структура лендинга.</dd></div>
+                        <div><dt>Стек</dt><dd>HTML, CSS, JavaScript, Swiper, nginx, HTTPS</dd></div>
+                    </dl>
                     <a class="btn" href="https://dacha.sniper541.com/" target="_blank" rel="noreferrer" data-ru="Открыть сайт" data-en="Open website">Открыть сайт</a>
                 </div>
             </article>
