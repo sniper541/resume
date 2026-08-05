@@ -327,3 +327,135 @@ main {
         width: 100%;
     }
 }
+
+
+/* Search_HH portfolio card */
+.project-visual {
+    display: grid;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    padding: 22px;
+    background:
+        radial-gradient(circle at 18% 18%, rgba(72, 217, 178, .22), transparent 30%),
+        linear-gradient(135deg, #0b1422 0%, #111f33 48%, #08111f 100%);
+}
+
+.hh-visual {
+    align-items: center;
+}
+
+.hh-window {
+    width: min(100%, 560px);
+    margin: 0 auto;
+    border: 1px solid rgba(155, 174, 199, .24);
+    border-radius: 18px;
+    background: rgba(7, 13, 22, .78);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .24);
+    overflow: hidden;
+}
+
+.hh-window-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    color: var(--soft);
+    font-size: .82rem;
+}
+
+.hh-window-top span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(155, 174, 199, .38);
+}
+
+.hh-window-top span:first-child { background: #ff5f6d; }
+.hh-window-top span:nth-child(2) { background: #f7c948; }
+.hh-window-top span:nth-child(3) { background: var(--accent); }
+.hh-window-top strong { margin-left: auto; }
+
+.hh-search-row {
+    display: grid;
+    gap: 6px;
+    margin: 16px;
+    padding: 15px;
+    border: 1px solid rgba(72, 217, 178, .22);
+    border-radius: 14px;
+    background: rgba(72, 217, 178, .08);
+}
+
+.hh-search-row b {
+    color: var(--text);
+    font-size: 1.05rem;
+}
+
+.hh-search-row small {
+    color: var(--muted);
+}
+
+.hh-flow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 0 16px 16px;
+}
+
+.hh-flow span {
+    min-width: 0;
+    padding: 9px 8px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--blue);
+    background: rgba(138, 191, 255, .08);
+    font-size: .78rem;
+    font-weight: 850;
+    text-align: center;
+}
+
+.hh-status-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    border-top: 1px solid var(--line);
+    background: var(--line);
+}
+
+.hh-status-list p {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 14px 10px;
+    background: rgba(10, 20, 34, .86);
+    text-align: center;
+}
+
+.hh-status-list strong {
+    color: var(--accent);
+    font-size: 1.35rem;
+}
+
+.hh-status-list span {
+    color: var(--muted);
+    font-size: .72rem;
+}
+
+@media (max-width: 640px) {
+    .project-visual {
+        padding: 14px;
+    }
+
+    .hh-flow,
+    .hh-status-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Wb_print portfolio card */
+.wb-print-image {
+    background:
+        radial-gradient(circle at 16% 12%, rgba(72, 217, 178, .16), transparent 34%),
+        #0b1322;
+}

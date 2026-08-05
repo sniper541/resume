@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Проекты — Михаил Талызин</title>
-    <meta name="description" content="Кейсы Михаила Талызина: DevOps-панель, Telegram-бот, публичный сайт гостевых домиков.">
-    <link rel="stylesheet" href="style.css?v=10">
+    <meta name="description" content="Кейсы Михаила Талызина: DevOps-панель, Telegram-боты, автоматизация откликов hh.ru, утилиты для Wildberries и публичный сайт гостевых домиков.">
+    <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
     <header class="topbar">
@@ -28,7 +28,7 @@
                 <span class="eyebrow">Portfolio cases</span>
                 <h1 data-ru="Проекты как практические кейсы" data-en="Projects as practical cases">Проекты как практические кейсы</h1>
             </div>
-            <p data-ru="Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-бота и публичного сайта." data-en="Not just a link list: each project shows the task, implementation and technical value — from a private DevOps panel to a Telegram bot and a public website.">Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-бота и публичного сайта.</p>
+            <p data-ru="Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-ботов, автоматизации hh.ru и публичного сайта." data-en="Not just a link list: each project shows the task, implementation and technical value — from a private DevOps panel to Telegram bots, hh.ru automation, Wildberries utilities and a public website.">Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-ботов, автоматизации hh.ru и публичного сайта.</p>
         </section>
 
         <section class="project-grid" aria-label="Список проектов">
@@ -58,6 +58,54 @@
                         <div><dt>Стек</dt><dd>Python, Telegram Bot API, download helpers</dd></div>
                     </dl>
                     <a class="btn disabled" aria-disabled="true" data-ru="Бот приватный" data-en="Private bot">Бот приватный</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-visual hh-visual" aria-label="Визуал проекта HH Apply Assistant">
+                    <div class="hh-window">
+                        <div class="hh-window-top"><span></span><span></span><span></span><strong>HH Apply Assistant</strong></div>
+                        <div class="hh-search-row">
+                            <b>DevOps engineer</b>
+                            <small>remote · 180k+ · no agency</small>
+                        </div>
+                        <div class="hh-flow">
+                            <span>setup.ps1</span>
+                            <span>login.ps1</span>
+                            <span>run.ps1</span>
+                        </div>
+                        <div class="hh-status-list">
+                            <p><strong>24</strong><span>vacancies scanned</span></p>
+                            <p><strong>7</strong><span>matched filters</span></p>
+                            <p><strong>3</strong><span>applications sent</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="tag">Automation / Python</span>
+                    <h2>Search_HH</h2>
+                    <p data-ru="Локальный помощник для откликов на вакансии hh.ru: настройка поиска, ручной логин, фильтры по городу, формату, роли, опыту, зарплате и автоматический запуск откликов." data-en="Local assistant for hh.ru job applications: search setup, manual login, filters by city, work format, role, experience, salary and automated application runs.">Локальный помощник для откликов на вакансии hh.ru: настройка поиска, ручной логин, фильтры по городу, формату, роли, опыту, зарплате и автоматический запуск откликов.</p>
+                    <dl class="case-list">
+                        <div><dt>Задача</dt><dd>Ускорить регулярные отклики без хранения чужих аккаунтов, паролей или резюме в проекте.</dd></div>
+                        <div><dt>Сделано</dt><dd>Меню настройки, ручной login в браузере, поиск по справочникам hh.ru, лимиты запуска, исключающие слова, сопроводительное письмо и отклик по URL.</dd></div>
+                        <div><dt>Стек</dt><dd>Python, Playwright, hh.ru API, PowerShell scripts</dd></div>
+                    </dl>
+                    <div class="project-actions"><a class="btn" href="https://github.com/sniper541/Search_HH" target="_blank" rel="noreferrer" data-ru="Открыть GitHub" data-en="Open GitHub">Открыть GitHub</a></div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img class="project-image-contain wb-print-image" src="img/wb-print-card.webp?v=1" alt="Интерфейс Wb_print для печати этикеток Wildberries" loading="lazy" decoding="async">
+                <div>
+                    <span class="tag">Desktop automation</span>
+                    <h2>Wb_print</h2>
+                    <p data-ru="Windows-программа для быстрой печати этикеток и штрихкодов Wildberries из .docx-файлов: выбор товара, выбор штрихкода, количество копий и отправка на печать через Microsoft Word." data-en="Windows app for fast Wildberries label and barcode printing from .docx files: product selection, barcode selection, copy count and printing through Microsoft Word.">Windows-программа для быстрой печати этикеток и штрихкодов Wildberries из .docx-файлов: выбор товара, выбор штрихкода, количество копий и отправка на печать через Microsoft Word.</p>
+                    <dl class="case-list">
+                        <div><dt>Задача</dt><dd>Упростить ручную печать WB-этикеток, когда товары лежат в папках, а штрихкоды хранятся отдельными .docx-файлами.</dd></div>
+                        <div><dt>Сделано</dt><dd>GUI для выбора папки, товара, файла штрихкода и количества этикеток; печать выполняется через Word COM.</dd></div>
+                        <div><dt>Стек</dt><dd>Python, CustomTkinter, pywin32, Microsoft Word COM, PyInstaller</dd></div>
+                    </dl>
+                    <div class="project-actions"><a class="btn" href="https://github.com/sniper541/Wb_print" target="_blank" rel="noreferrer" data-ru="Открыть GitHub" data-en="Open GitHub">Открыть GitHub</a></div>
                 </div>
             </article>
 
