@@ -5,6 +5,9 @@ server {
     root /opt/project/resume.sniper541/site;
     index index.html;
     charset utf-8;
+    gzip_proxied any;
+    gzip_vary on;
+    gzip_types text/css application/javascript image/svg+xml;
 
     location / {
         try_files $uri $uri/ /index.html;

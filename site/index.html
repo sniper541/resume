@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Михаил Талызин — DevOps Engineer</title>
-    <meta name="description" content="Михаил Талызин: DevOps Engineer, production support, CI/CD, Linux, Docker, Kubernetes, monitoring and automation.">
-    <link rel="stylesheet" href="style.css?v=8">
+    <meta name="description" content="Михаил Талызин — DevOps Engineer: банковский production, Linux, Docker, CI/CD, TeamCity, Vault, PostgreSQL и observability. Kubernetes, GitOps, ArgoCD, Terraform и AWS в production-like проекте.">
+    <link rel="stylesheet" href="fonts/portfolio-type.css">
+    <link rel="stylesheet" href="style.css?v=14">
 </head>
-<body>
+<body><a class="skip-link" href="#profile" data-ru="К содержанию" data-en="Skip to content">К содержанию</a>
     <header class="topbar">
-        <a class="brand" href="/resume/">Mikhail Talyzin</a>
+        <span class="brand">Mikhail Talyzin</span>
         <nav class="topnav" aria-label="Навигация">
             <a href="#profile" data-ru="Профиль" data-en="Profile">Профиль</a>
             <a href="#work" data-ru="Опыт" data-en="Experience">Опыт</a>
@@ -26,22 +27,21 @@
     </header>
 
     <main>
-        <section class="hero">
-            <div class="hero-copy">
-                <span class="eyebrow" data-ru="DevOps Engineer · Production Support" data-en="DevOps Engineer · Production Support">DevOps Engineer · Production Support</span>
-                <h1 data-ru="Михаил Талызин" data-en="Mikhail Talyzin">Михаил Талызин</h1>
-                <p class="lead" data-ru="DevOps-инженер, который умеет поддерживать production, строить CI/CD, автоматизировать рутину и быстро разбираться в инцидентах на стыке Linux, Java-сервисов, баз данных и инфраструктуры." data-en="DevOps engineer focused on production support, CI/CD, automation and incident troubleshooting across Linux, Java services, databases and infrastructure.">DevOps-инженер, который умеет поддерживать production, строить CI/CD, автоматизировать рутину и быстро разбираться в инцидентах на стыке Linux, Java-сервисов, баз данных и инфраструктуры.</p>
+<section class="hero" id="home" aria-labelledby="hero-name">
+            <div class="hero-copy"><p class="role">DevOps Engineer</p>
+
+                <h1 id="hero-name" data-ru="Михаил Талызин" data-en="Mikhail Talyzin">Михаил Талызин</h1>
+                <p class="lead" data-ru="Банковский production, CI/CD и автоматизация. Разбираю инциденты и строю надёжную поставку изменений." data-en="Banking production, CI/CD and automation. I troubleshoot incidents and build reliable software delivery.">Банковский production, CI/CD и автоматизация. Разбираю инциденты и строю надёжную поставку изменений.</p>
                 <div class="hero-actions">
-                    <a class="btn primary" href="/projects/" data-ru="Смотреть проекты" data-en="View projects">Смотреть проекты</a>
+                    <a class="btn primary" href="https://t.me/sniper541" target="_blank" rel="noreferrer" data-ru="Связаться" data-en="Get in touch">Связаться</a>
                     <a class="btn" href="resume.pdf" data-ru="Скачать PDF" data-en="Download PDF">Скачать PDF</a>
-                    <a class="btn ghost" href="https://t.me/sniper541" target="_blank" rel="noreferrer">Telegram</a>
+                    <a class="btn ghost" href="/projects/" data-ru="Смотреть проекты" data-en="View projects">Смотреть проекты</a>
                 </div>
             </div>
             <aside class="profile-card" aria-label="Контакты">
-                <img class="profile-photo" src="img/photo.jpg" alt="Михаил Талызин">
-                <div class="profile-contact">
+                <img width="640" height="664" class="profile-photo" src="img/photo.jpg" alt="Михаил Талызин">
+                <div class="profile-contact" id="contact-details">
                     <strong data-ru="Контакты" data-en="Contacts">Контакты</strong>
-                    <a href="tel:+79237463336">+7 (923) 746-3336</a>
                     <a href="mailto:sniper28.06@mail.ru">sniper28.06@mail.ru</a>
                     <a href="https://t.me/sniper541" target="_blank" rel="noreferrer">Telegram: sniper541</a>
                     <a href="https://github.com/sniper541" target="_blank" rel="noreferrer">GitHub: sniper541</a>
@@ -49,114 +49,119 @@
             </aside>
         </section>
 
-        <section class="proof-grid" aria-label="Коротко">
-            <article><span data-ru="Опыт в IT" data-en="IT experience">Опыт в IT</span><strong>10+ лет</strong></article>
-            <article><span data-ru="DevOps" data-en="DevOps">DevOps</span><strong>4+ года</strong></article>
+<section class="proof-grid" aria-label="Коротко">
+            <article><span data-ru="Опыт в IT" data-en="IT experience">Опыт в IT</span><strong  data-ru="10+ лет" data-en="10+ years">10+ лет</strong></article>
+            <article><span data-ru="DevOps" data-en="DevOps">DevOps</span><strong  data-ru="4+ года" data-en="4+ years">4+ года</strong></article>
             <article><span data-ru="Среда" data-en="Environment">Среда</span><strong>Production · Banking</strong></article>
             <article><span data-ru="Фокус" data-en="Focus">Фокус</span><strong>CI/CD · Linux · Kubernetes</strong></article>
         </section>
 
-        <section id="profile" class="section profile-section">
+<section id="profile" class="section profile-section">
             <div class="section-head">
-                <span class="eyebrow" data-ru="Профиль" data-en="Profile">Профиль</span>
+
                 <h2 data-ru="Production, автоматизация и надежная поставка изменений" data-en="Production, automation and reliable delivery">Production, автоматизация и надежная поставка изменений</h2>
             </div>
             <div class="profile-grid">
-                <article class="profile-summary">
-                    <p data-ru="Более 10 лет в IT, включая 4+ года в DevOps и сопровождении production-систем в банковском секторе и крупной распределенной инфраструктуре. Практический опыт: deployment, troubleshooting, monitoring, hotfix/release-процессы, взаимодействие с командами разработки и инфраструктуры." data-en="More than 10 years in IT, including 4+ years in DevOps and production support for banking systems and large distributed infrastructure. Practical experience: deployment, troubleshooting, monitoring, hotfix/release processes and collaboration with development and infrastructure teams.">Более 10 лет в IT, включая 4+ года в DevOps и сопровождении production-систем в банковском секторе и крупной распределенной инфраструктуре. Практический опыт: deployment, troubleshooting, monitoring, hotfix/release-процессы, взаимодействие с командами разработки и инфраструктуры.</p>
-                </article>
+                <article class="profile-summary"><p  data-ru="Более 10 лет в IT, включая 4+ года в DevOps и сопровождении production-систем в банковском секторе и распределённой инфраструктуре. CI/CD, deployment, troubleshooting, release/hotfix, observability и автоматизация — в работе с разработчиками и инфраструктурными командами. Kubernetes, GitOps и Infrastructure as Code развиваю на собственной production-like платформе." data-en="10+ years in IT, including 4+ years in DevOps and production support for banking systems and distributed infrastructure. CI/CD, deployment, troubleshooting, release/hotfix, observability and automation in collaboration with development and infrastructure teams. I develop Kubernetes, GitOps and Infrastructure as Code skills on my own production-like platform.">Более 10 лет в IT, включая 4+ года в DevOps и сопровождении production-систем в банковском секторе и распределённой инфраструктуре. CI/CD, deployment, troubleshooting, release/hotfix, observability и автоматизация — в работе с разработчиками и инфраструктурными командами. Kubernetes, GitOps и Infrastructure as Code развиваю на собственной production-like платформе.</p></article>
                 <article>
                     <h3 data-ru="Что делаю хорошо" data-en="What I do well">Что делаю хорошо</h3>
-                    <ul class="clean-list">
-                        <li data-ru="Разбираю production-инциденты и нахожу причину, а не только симптом." data-en="Investigate production incidents and find root causes, not only symptoms.">Разбираю production-инциденты и нахожу причину, а не только симптом.</li>
-                        <li data-ru="Настраиваю CI/CD и делаю релизы предсказуемыми." data-en="Build CI/CD and make releases predictable.">Настраиваю CI/CD и делаю релизы предсказуемыми.</li>
-                        <li data-ru="Автоматизирую ручные операции Python/Bash-скриптами и web-инструментами." data-en="Automate manual operations with Python/Bash scripts and web tools.">Автоматизирую ручные операции Python/Bash-скриптами и web-инструментами.</li>
-                        <li data-ru="Выстраиваю мониторинг и алертинг так, чтобы команда видела проблему заранее." data-en="Build monitoring and alerting that helps teams catch problems early.">Выстраиваю мониторинг и алертинг так, чтобы команда видела проблему заранее.</li>
-                    </ul>
+                    <ul class="clean-list"><li  data-ru="Разбираю production-инциденты системно: логи, метрики, сеть, Java-приложения, БД и инфраструктура." data-en="Troubleshoot production incidents across logs, metrics, networking, Java applications, databases and infrastructure.">Разбираю production-инциденты системно: логи, метрики, сеть, Java-приложения, БД и инфраструктура.</li>
+<li  data-ru="Выстраиваю CI/CD от commit до deployment и release/hotfix; security checks применяю в собственном проекте." data-en="Build CI/CD from commit to deployment and release/hotfix; apply security checks in my own project.">Выстраиваю CI/CD от commit до deployment и release/hotfix; security checks применяю в собственном проекте.</li>
+<li  data-ru="Сопровождаю Docker-сервисы; на production-like платформе разворачиваю Kubernetes workloads через Helm и GitOps." data-en="Operate Docker services; deploy Kubernetes workloads with Helm and GitOps on a production-like platform.">Сопровождаю Docker-сервисы; на production-like платформе разворачиваю Kubernetes workloads через Helm и GitOps.</li>
+<li  data-ru="Автоматизирую операции на Python/Bash и через web-инструменты; инфраструктуру проекта — Ansible и Terraform." data-en="Automate operations with Python/Bash and web tools; manage project infrastructure with Ansible and Terraform.">Автоматизирую операции на Python/Bash и через web-инструменты; инфраструктуру проекта — Ansible и Terraform.</li>
+<li  data-ru="Выстраиваю observability: метрики, логи, dashboards и alerts для диагностики и раннего обнаружения проблем." data-en="Build observability with metrics, logs, dashboards and alerts for diagnosis and early issue detection.">Выстраиваю observability: метрики, логи, dashboards и alerts для диагностики и раннего обнаружения проблем.</li>
+<li  data-ru="Работаю с Vault и TLS; в проекте применяю IAM, service authentication и least privilege." data-en="Work with Vault and TLS; apply IAM, service authentication and least privilege in my project.">Работаю с Vault и TLS; в проекте применяю IAM, service authentication и least privilege.</li></ul>
                 </article>
                 <article>
                     <h3 data-ru="Достижения" data-en="Achievements">Достижения</h3>
-                    <ul class="clean-list">
-                        <li data-ru="CI/CD для Java-сервисов в TeamCity с Docker и HashiCorp Vault." data-en="CI/CD for Java services in TeamCity with Docker and HashiCorp Vault.">CI/CD для Java-сервисов в TeamCity с Docker и HashiCorp Vault.</li>
-                        <li data-ru="Мониторинг и алертинг для 50+ сервисов: Prometheus, Grafana, Zabbix, Kibana." data-en="Monitoring and alerting for 50+ services: Prometheus, Grafana, Zabbix, Kibana.">Мониторинг и алертинг для 50+ сервисов: Prometheus, Grafana, Zabbix, Kibana.</li>
-                        <li data-ru="Внутренние PHP/JS-инструменты для тестовых бизнес-процессов и API/Camunda." data-en="Internal PHP/JS tools for test business processes and API/Camunda workflows.">Внутренние PHP/JS-инструменты для тестовых бизнес-процессов и API/Camunda.</li>
-                    </ul>
+                    <ul class="clean-list"><li  data-ru="Разработал и сопровождаю CI/CD Java-сервисов в TeamCity с Docker и Vault для управляемой поставки изменений." data-en="Built and maintain Java CI/CD in TeamCity with Docker and Vault for controlled software delivery.">Разработал и сопровождаю CI/CD Java-сервисов в TeamCity с Docker и Vault для управляемой поставки изменений.</li>
+<li  data-ru="Настроил мониторинг и alerting для 50+ сервисов: Prometheus, Grafana, Zabbix и Kibana." data-en="Configured monitoring and alerting for 50+ services with Prometheus, Grafana, Zabbix and Kibana.">Настроил мониторинг и alerting для 50+ сервисов: Prometheus, Grafana, Zabbix и Kibana.</li>
+<li  data-ru="Создал PHP/JS-инструменты для тестовых бизнес-процессов и API/Camunda, автоматизировав ручные проверки." data-en="Built PHP/JS tools for test business processes and API/Camunda, automating manual checks.">Создал PHP/JS-инструменты для тестовых бизнес-процессов и API/Camunda, автоматизировав ручные проверки.</li>
+<li  data-ru="Автоматизировал операции Oracle/PostgreSQL и внутренних сервисов через TeamCity, Bash/Python и web-интерфейсы." data-en="Automated Oracle/PostgreSQL and internal service operations with TeamCity, Bash/Python and web interfaces.">Автоматизировал операции Oracle/PostgreSQL и внутренних сервисов через TeamCity, Bash/Python и web-интерфейсы.</li>
+<li  data-ru="Построил собственную production-like Kubernetes-платформу: GitOps, ArgoCD, Vault, Keycloak, Kafka и observability." data-en="Built my own production-like Kubernetes platform with GitOps, ArgoCD, Vault, Keycloak, Kafka and observability.">Построил собственную production-like Kubernetes-платформу: GitOps, ArgoCD, Vault, Keycloak, Kafka и observability.</li>
+<li  data-ru="Добавил в проект DevSecOps pipeline: Gitleaks, Trivy и SBOM для проверки секретов, уязвимостей и состава артефактов." data-en="Added a project DevSecOps pipeline with Gitleaks, Trivy and SBOM to check secrets, vulnerabilities and artifact contents.">Добавил в проект DevSecOps pipeline: Gitleaks, Trivy и SBOM для проверки секретов, уязвимостей и состава артефактов.</li></ul>
                 </article>
             </div>
         </section>
 
-        <section id="skills" class="section">
-            <div class="section-head inline-head">
-                <div>
-                    <span class="eyebrow" data-ru="Skill matrix" data-en="Skill matrix">Skill matrix</span>
-                    <h2 data-ru="Навыки по направлениям" data-en="Skills by area">Навыки по направлениям</h2>
-                </div>
-                <p data-ru="Стек сгруппирован по задачам, которые встречаются в production и DevOps-практике." data-en="Grouped by practical production and DevOps tasks.">Стек сгруппирован по задачам, которые встречаются в production и DevOps-практике.</p>
-            </div>
-            <div class="skill-matrix">
-                <article><span>01</span><h3>Infrastructure</h3><p>Linux, TCP/IP, Ubuntu, RedHat, Nginx, Git</p></article>
-                <article><span>02</span><h3>Delivery</h3><p>Docker, Kubernetes, Ansible, Jenkins, TeamCity, Vault</p></article>
-                <article><span>03</span><h3>Monitoring</h3><p>Zabbix, Grafana, Prometheus, Kibana</p></article>
-                <article><span>04</span><h3>Databases</h3><p>PostgreSQL, MySQL, MS SQL, SQL, Apache Ignite</p></article>
-                <article><span>05</span><h3>Automation</h3><p>Python, Bash, PowerShell, JavaScript, C</p></article>
-                <article><span>06</span><h3>Tools</h3><p>Postman, Jira, Confluence, Camunda, API integrations</p></article>
-            </div>
-        </section>
-
-        <section id="work" class="section">
+<section id="work" class="section">
             <div class="section-head">
-                <span class="eyebrow" data-ru="Опыт" data-en="Experience">Опыт</span>
+
                 <h2 data-ru="Работа с production-системами" data-en="Production systems experience">Работа с production-системами</h2>
             </div>
             <div class="timeline">
                 <article class="job">
-                    <div class="job-meta"><strong>Газпромбанк</strong><span>Июнь 2023 — сейчас</span></div>
+                    <div class="job-meta"><strong  data-ru="Газпромбанк" data-en="Gazprombank">Газпромбанк</strong><span  data-ru="Июнь 2023 — сейчас" data-en="June 2023 – present">Июнь 2023 — сейчас</span></div>
                     <div class="job-body">
                         <h3>DevOps Engineer</h3>
+                        <ul><li  data-ru="Разработка и сопровождение CI/CD Java-сервисов в TeamCity: build, артефакты, deployment, release/hotfix." data-en="Develop and maintain Java CI/CD in TeamCity: build, artifacts, deployment and release/hotfix.">Разработка и сопровождение CI/CD Java-сервисов в TeamCity: build, артефакты, deployment, release/hotfix.</li>
+<li  data-ru="Развёртывание и поддержка Linux/Docker-сервисов, конфигурация Nginx/Angie и работа с Nexus." data-en="Deploy and operate Linux/Docker services, configure Nginx/Angie and work with Nexus.">Развёртывание и поддержка Linux/Docker-сервисов, конфигурация Nginx/Angie и работа с Nexus.</li>
+<li  data-ru="Интеграция HashiCorp Vault для безопасной работы с credentials и application secrets." data-en="Integrate HashiCorp Vault for secure handling of credentials and application secrets.">Интеграция HashiCorp Vault для безопасной работы с credentials и application secrets.</li>
+<li  data-ru="Автоматизация Oracle/PostgreSQL: обезличивание, grants, recompilation, индексы, триггеры и служебные jobs." data-en="Automate Oracle/PostgreSQL operations: anonymization, grants, recompilation, indexes, triggers and maintenance jobs.">Автоматизация Oracle/PostgreSQL: обезличивание, grants, recompilation, индексы, триггеры и служебные jobs.</li>
+<li  data-ru="Мониторинг, alerting и troubleshooting production через Prometheus, Grafana, Zabbix и Kibana." data-en="Monitor, alert and troubleshoot production with Prometheus, Grafana, Zabbix and Kibana.">Мониторинг, alerting и troubleshooting production через Prometheus, Grafana, Zabbix и Kibana.</li>
+<li  data-ru="Внутренние инструменты на Python/Bash/PHP/JavaScript и REST API для эксплуатационных задач и API/Camunda." data-en="Build internal Python/Bash/PHP/JavaScript and REST API tools for operations and API/Camunda workflows.">Внутренние инструменты на Python/Bash/PHP/JavaScript и REST API для эксплуатационных задач и API/Camunda.</li>
+<li  data-ru="Автоматизация deployment и проверок актуальности приложений через TeamCity, Git и Bitbucket." data-en="Automate deployment and application version checks with TeamCity, Git and Bitbucket.">Автоматизация deployment и проверок актуальности приложений через TeamCity, Git и Bitbucket.</li>
+<li  data-ru="Работа с SSL/TLS-сертификатами: проверка сроков действия и автоматизация контроля." data-en="Manage SSL/TLS certificates, check expiry dates and automate checks.">Работа с SSL/TLS-сертификатами: проверка сроков действия и автоматизация контроля.</li></ul>
+                    </div>
+                </article>
+                <article class="job">
+                    <div class="job-meta"><strong  data-ru="Сбер" data-en="Sber">Сбер</strong><span  data-ru="Октябрь 2022 — май 2023" data-en="October 2022 – May 2023">Октябрь 2022 — май 2023</span></div>
+                    <div class="job-body">
+                        <h3  data-ru="Ведущий инженер поддержки и администрирования ИТ-систем" data-en="Lead IT Systems Support and Administration Engineer">Ведущий инженер поддержки и администрирования ИТ-систем</h3>
                         <ul>
-                            <li>Поддержка и развитие CI/CD-пайплайнов для Java-сервисов.</li>
-                            <li>Развертывание сервисов в Docker на Linux, работа с Nginx и Nexus.</li>
-                            <li>Мониторинг и алертинг: Prometheus, Grafana, Zabbix, Kibana.</li>
-                            <li>Автоматизация задач на Bash/Python и создание внутренних web-интерфейсов.</li>
+                            <li  data-ru="Поддержка интегрированных ИТ-систем по ITSM-практикам." data-en="Supported integrated IT systems using ITSM practices.">Поддержка интегрированных ИТ-систем по ITSM-практикам.</li>
+                            <li  data-ru="Приемочные испытания, регламентные работы и внедрения." data-en="Performed acceptance testing, scheduled maintenance and rollouts.">Приемочные испытания, регламентные работы и внедрения.</li>
+                            <li  data-ru="Оперативное устранение инцидентов и поддержка пользователей." data-en="Resolved incidents and supported users.">Оперативное устранение инцидентов и поддержка пользователей.</li>
                         </ul>
                     </div>
                 </article>
                 <article class="job">
-                    <div class="job-meta"><strong>Сбер</strong><span>Октябрь 2022 — май 2023</span></div>
+                    <div class="job-meta"><strong  data-ru="ООО Годовалов" data-en="Godovalov LLC">ООО Годовалов</strong><span  data-ru="Апрель 2015 — июль 2022" data-en="April 2015 – July 2022">Апрель 2015 — июль 2022</span></div>
                     <div class="job-body">
-                        <h3>Ведущий инженер поддержки и администрирования ИТ-систем</h3>
+                        <h3  data-ru="Системный администратор" data-en="System Administrator">Системный администратор</h3>
                         <ul>
-                            <li>Поддержка интегрированных ИТ-систем по ITSM-практикам.</li>
-                            <li>Приемочные испытания, регламентные работы и внедрения.</li>
-                            <li>Оперативное устранение инцидентов и поддержка пользователей.</li>
-                        </ul>
-                    </div>
-                </article>
-                <article class="job">
-                    <div class="job-meta"><strong>ООО Годовалов</strong><span>Апрель 2015 — июль 2022</span></div>
-                    <div class="job-body">
-                        <h3>Системный администратор</h3>
-                        <ul>
-                            <li>Администрирование серверов, рабочих станций и сетевого ПО.</li>
-                            <li>Резервное копирование, восстановление данных и поддержка пользователей.</li>
-                            <li>Мониторинг производительности сети и обеспечение стабильной работы инфраструктуры.</li>
+                            <li  data-ru="Администрирование серверов, рабочих станций и сетевого ПО." data-en="Administered servers, workstations and network software.">Администрирование серверов, рабочих станций и сетевого ПО.</li>
+                            <li  data-ru="Резервное копирование, восстановление данных и поддержка пользователей." data-en="Managed backups, data recovery and user support.">Резервное копирование, восстановление данных и поддержка пользователей.</li>
+                            <li  data-ru="Мониторинг производительности сети и обеспечение стабильной работы инфраструктуры." data-en="Monitored network performance and maintained infrastructure stability.">Мониторинг производительности сети и обеспечение стабильной работы инфраструктуры.</li>
                         </ul>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="section education-section">
+<section id="skills" class="section">
             <div class="section-head">
-                <span class="eyebrow" data-ru="Образование" data-en="Education">Образование</span>
-                <h2 data-ru="Высшее и среднее профессиональное" data-en="Higher and vocational education">Высшее и среднее профессиональное</h2>
+                <div>
+
+                    <h2 data-ru="Навыки по направлениям" data-en="Skills by area">Навыки по направлениям</h2>
+                </div>
+                <p  data-ru="Рабочий стек и практика на собственной платформе. Kubernetes, GitOps, Terraform и AWS относятся к production-like проекту, а не к банковскому production." data-en="Professional stack and hands-on platform practice. Kubernetes, GitOps, Terraform and AWS belong to my production-like project, not banking production.">Рабочий стек и практика на собственной платформе. Kubernetes, GitOps, Terraform и AWS относятся к production-like проекту, а не к банковскому production.</p>
+            </div>
+            <div class="skill-matrix"><article><h3>Containers & Kubernetes</h3><p class="skill-core">Docker · Kubernetes</p><p>K3s · Helm · Traefik · Strimzi · cert-manager</p></article>
+<article><h3>CI/CD & GitOps</h3><p class="skill-core">TeamCity · ArgoCD · GitHub Actions</p><p>Jenkins · Git · GitOps · Bitbucket</p></article>
+<article><h3>Infrastructure & IaC</h3><p class="skill-core">Linux · Terraform · Ansible</p><p>Ubuntu · Red Hat · Nginx · Angie</p></article>
+<article><h3>Cloud & Networking</h3><p class="skill-core">AWS · TCP/IP · DNS</p><p>HTTP/HTTPS · Networking</p></article>
+<article><h3>Observability</h3><p class="skill-core">Prometheus · Grafana</p><p>Loki · Alertmanager · Zabbix · Kibana</p></article>
+<article><h3>Security & IAM</h3><p class="skill-core">HashiCorp Vault · Keycloak</p><p>OIDC/OAuth2 · TLS · Secrets Management · Trivy · Gitleaks · SBOM</p></article>
+<article><h3>Data & Messaging</h3><p class="skill-core">PostgreSQL · Kafka</p><p>Oracle · MySQL · MS SQL · Apache Ignite</p></article>
+<article><h3>Automation & Development</h3><p class="skill-core">Python · Bash · REST API</p><p>PowerShell · JavaScript · PHP · C · SQL · Camunda · Postman · Jira · Confluence</p></article></div>
+        </section>
+
+<section id="platform" class="section platform-section"><div class="section-head"><h2>Production-like FinOps Platform</h2><p  data-ru="Самостоятельный проект · end-to-end DevOps-практика" data-en="Independent project · end-to-end DevOps practice">Самостоятельный проект · end-to-end DevOps-практика</p></div><p class="platform-intro" data-ru="Построил платформу для практики полного цикла: от инфраструктуры и deployment до доступа, событий и наблюдаемости. Это production-like среда, отдельно от опыта банковского production." data-en="Built a platform to practice the full lifecycle, from infrastructure and deployment to access, events and observability. This is a production-like environment, separate from banking production experience.">Построил платформу для практики полного цикла: от инфраструктуры и deployment до доступа, событий и наблюдаемости. Это production-like среда, отдельно от опыта банковского production.</p><div class="platform-grid"><article><h3  data-ru="Поставка и инфраструктура" data-en="Delivery &amp; infrastructure">Поставка и инфраструктура</h3><p  data-ru="Kubernetes/K3s, Helm и ArgoCD: декларативный deployment через GitOps. Terraform, Ansible и AWS для инфраструктурной практики." data-en="Kubernetes/K3s, Helm and ArgoCD for declarative GitOps deployment. Terraform, Ansible and AWS for infrastructure practice.">Kubernetes/K3s, Helm и ArgoCD: декларативный deployment через GitOps. Terraform, Ansible и AWS для инфраструктурной практики.</p></article><article><h3  data-ru="Доступ и безопасность" data-en="Access &amp; security">Доступ и безопасность</h3><p  data-ru="Vault, Keycloak и OIDC/OAuth2. TLS и secrets management; Gitleaks, Trivy и SBOM в DevSecOps pipeline." data-en="Vault, Keycloak and OIDC/OAuth2. TLS and secrets management; Gitleaks, Trivy and SBOM in the DevSecOps pipeline.">Vault, Keycloak и OIDC/OAuth2. TLS и secrets management; Gitleaks, Trivy и SBOM в DevSecOps pipeline.</p></article><article><h3  data-ru="Данные и наблюдаемость" data-en="Data &amp; observability">Данные и наблюдаемость</h3><p  data-ru="Kafka/Strimzi и PostgreSQL. Prometheus, Grafana, Loki и Alertmanager для метрик, логов и уведомлений." data-en="Kafka/Strimzi and PostgreSQL. Prometheus, Grafana, Loki and Alertmanager for metrics, logs and alerts.">Kafka/Strimzi и PostgreSQL. Prometheus, Grafana, Loki и Alertmanager для метрик, логов и уведомлений.</p></article></div></section>
+
+<section class="section education-section">
+            <div class="section-head">
+
+                <h2  data-ru="Образование" data-en="Education">Образование</h2>
             </div>
             <div class="education-grid">
-                <article><strong>Сибирская государственная геодезическая академия</strong><span>Инженер информационных систем, 2015</span></article>
-                <article><strong>НГППК</strong><span>Техник-программист, 2009</span></article>
+                <article><strong  data-ru="Сибирская государственная геодезическая академия" data-en="Siberian State Academy of Geodesy">Сибирская государственная геодезическая академия</strong><span  data-ru="Инженер информационных систем, 2015" data-en="Information Systems Engineer, 2015">Инженер информационных систем, 2015</span></article>
+                <article><strong  data-ru="НГППК" data-en="NGPPK">НГППК</strong><span  data-ru="Техник-программист, 2009" data-en="Programming Technician, 2009">Техник-программист, 2009</span></article>
             </div>
         </section>
-    </main>
+
+<section class="contact-section" id="contact"><div class="contact-actions"><a class="contact-link" href="mailto:sniper28.06@mail.ru">sniper28.06@mail.ru</a><a class="btn" href="https://t.me/sniper541" target="_blank" rel="noreferrer">Telegram</a></div></section>
+</main>
 
     <script>
         const languageSwitch = document.querySelector('#languageSwitch');
@@ -164,15 +169,39 @@
 
         function setLanguage(lang) {
             translated.forEach((node) => {
-                node.innerHTML = node.dataset[lang] || node.innerHTML;
+                node.textContent = node.dataset[lang] || node.textContent;
             });
             document.documentElement.lang = lang;
-            localStorage.setItem('resumeLanguage', lang);
+            try { localStorage.setItem('resumeLanguage', lang); } catch {}
             languageSwitch.checked = lang === 'en';
+            languageSwitch.setAttribute('aria-label', lang === 'en' ? 'Switch to Russian' : 'Переключить на английский');
+            document.title = lang === 'en' ? 'Mikhail Talyzin — DevOps Engineer' : 'Михаил Талызин — DevOps Engineer';
+            document.querySelector('.topnav').setAttribute('aria-label', lang === 'en' ? 'Navigation' : 'Навигация');
+            document.querySelector('.profile-card').setAttribute('aria-label', lang === 'en' ? 'Contacts' : 'Контакты');
+            document.querySelector('.proof-grid').setAttribute('aria-label', lang === 'en' ? 'At a glance' : 'Коротко');
+            document.querySelector('.profile-photo').alt = lang === 'en' ? 'Mikhail Talyzin' : 'Михаил Талызин';
         }
 
         languageSwitch.addEventListener('change', () => setLanguage(languageSwitch.checked ? 'en' : 'ru'));
-        setLanguage(localStorage.getItem('resumeLanguage') || 'ru');
+        let savedLanguage = 'ru';
+        try { savedLanguage = localStorage.getItem('resumeLanguage') || 'ru'; } catch {}
+        setLanguage(savedLanguage === 'en' ? 'en' : 'ru');
+
+        // No entrance delay for keyboard navigation or reduced-motion preferences.
+        document.addEventListener('keydown', () => document.documentElement.classList.add('keyboard-navigation'), {once: true});
+        const navLinks = document.querySelectorAll('.topnav a[href^="#"]');
+        const navObserver = new IntersectionObserver((entries) => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                navLinks.forEach(link => {
+                    const current = link.hash === '#' + entry.target.id;
+                    link.classList.toggle('is-current', current);
+                    if (current) link.setAttribute('aria-current', 'location');
+                    else link.removeAttribute('aria-current');
+                });
+            }
+        }, {rootMargin: '-15% 0px -65% 0px', threshold: 0});
+        document.querySelectorAll('#home, #profile, #work, #skills').forEach(section => navObserver.observe(section));
     </script>
 </body>
 </html>

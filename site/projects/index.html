@@ -1,145 +1,84 @@
 <!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Проекты — Михаил Талызин</title>
-    <meta name="description" content="Кейсы Михаила Талызина: DevOps-панель, Telegram-боты, автоматизация откликов hh.ru, утилиты для Wildberries и публичный сайт гостевых домиков.">
-    <link rel="stylesheet" href="style.css?v=12">
-</head>
-<body>
-    <header class="topbar">
-        <a class="brand" href="/resume/">Mikhail Talyzin</a>
-        <nav>
-            <a class="back-link" href="https://resume.sniper541.com/" data-ru="← Назад" data-en="← Back">← Назад</a>
-            <a href="https://github.com/sniper541" target="_blank" rel="noreferrer">GitHub</a>
-        </nav>
-        <label class="language-toggle" aria-label="Переключить язык">
-            <span>RU</span>
-            <input id="languageSwitch" type="checkbox">
-            <i></i>
-            <span>EN</span>
-        </label>
-    </header>
-
-    <main>
-        <section class="hero compact-hero">
-            <div>
-                <span class="eyebrow">Portfolio cases</span>
-                <h1 data-ru="Проекты как практические кейсы" data-en="Projects as practical cases">Проекты как практические кейсы</h1>
-            </div>
-            <p data-ru="Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-ботов, автоматизации hh.ru и публичного сайта." data-en="Not just a link list: each project shows the task, implementation and technical value — from a private DevOps panel to Telegram bots, hh.ru automation, Wildberries utilities and a public website.">Не просто список ссылок: каждый проект показывает задачу, реализацию и техническую пользу — от приватной DevOps-панели до Telegram-ботов, автоматизации hh.ru и публичного сайта.</p>
-        </section>
-
-        <section class="project-grid" aria-label="Список проектов">
-            <article class="project-card featured">
-                <a class="screenshot-link" href="img/scripts-panel.png" target="_blank" rel="noreferrer" aria-label="Открыть полный скриншот scripts.sniper541.ru"><img src="img/scripts-panel-card.webp?v=1" alt="Административная панель scripts.sniper541.ru" loading="eager" decoding="async" fetchpriority="high"><span>Открыть полный скрин</span></a>
-                <div>
-                    <span class="tag">Private DevOps panel</span>
-                    <h2>scripts.sniper541.ru</h2>
-                    <p data-ru="Приватная web-панель для управления личной инфраструктурой: проекты, git-операции, systemd-сервисы, nginx/php-fpm и web-меню Telegram-ботов." data-en="Private web panel for personal infrastructure management: projects, git operations, systemd services, nginx/php-fpm and Telegram bot web menus.">Приватная web-панель для управления личной инфраструктурой: проекты, git-операции, systemd-сервисы, nginx/php-fpm и web-меню Telegram-ботов.</p>
-                    <dl class="case-list">
-                        <div><dt>Задача</dt><dd>Собрать единое место для операций без ручного SSH на каждый проект.</dd></div>
-                        <div><dt>Сделано</dt><dd>Whitelist-actions, CSRF, git status/push, service status/restart/logs, nginx/php-fpm tools.</dd></div>
-                        <div><dt>Стек</dt><dd>PHP, JavaScript, systemd, nginx, git</dd></div>
-                    </dl>
-                    <div class="project-actions"><a class="btn" href="img/scripts-panel.png" target="_blank" rel="noreferrer" data-ru="Открыть полный скрин" data-en="Open full screenshot">Открыть полный скрин</a><a class="btn disabled" aria-disabled="true" data-ru="Код приватный" data-en="Private code">Код приватный</a></div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <img class="project-image-contain" src="img/translite-bot-card.webp?v=1" alt="Telegram-бот translite" loading="lazy" decoding="async">
-                <div>
-                    <span class="tag">Telegram bot</span>
-                    <h2>translite bot</h2>
-                    <p data-ru="Telegram-бот для повседневных задач и обучения: перевод текста, скачивание видео/публикаций и вопросы для подготовки к DevOps-собеседованиям." data-en="Telegram bot for daily tasks and learning: translation, downloading videos/posts and DevOps interview questions.">Telegram-бот для повседневных задач и обучения: перевод текста, скачивание видео/публикаций и вопросы для подготовки к DevOps-собеседованиям.</p>
-                    <dl class="case-list">
-                        <div><dt>Функции</dt><dd>RU↔EN перевод, YouTube/Shorts/Reels downloads, DevOps quiz.</dd></div>
-                        <div><dt>Стек</dt><dd>Python, Telegram Bot API, download helpers</dd></div>
-                    </dl>
-                    <a class="btn disabled" aria-disabled="true" data-ru="Бот приватный" data-en="Private bot">Бот приватный</a>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-visual hh-visual" aria-label="Визуал проекта HH Apply Assistant">
-                    <div class="hh-window">
-                        <div class="hh-window-top"><span></span><span></span><span></span><strong>HH Apply Assistant</strong></div>
-                        <div class="hh-search-row">
-                            <b>DevOps engineer</b>
-                            <small>remote · 180k+ · no agency</small>
-                        </div>
-                        <div class="hh-flow">
-                            <span>setup.ps1</span>
-                            <span>login.ps1</span>
-                            <span>run.ps1</span>
-                        </div>
-                        <div class="hh-status-list">
-                            <p><strong>24</strong><span>vacancies scanned</span></p>
-                            <p><strong>7</strong><span>matched filters</span></p>
-                            <p><strong>3</strong><span>applications sent</span></p>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <span class="tag">Automation / Python</span>
-                    <h2>Search_HH</h2>
-                    <p data-ru="Локальный помощник для откликов на вакансии hh.ru: настройка поиска, ручной логин, фильтры по городу, формату, роли, опыту, зарплате и автоматический запуск откликов." data-en="Local assistant for hh.ru job applications: search setup, manual login, filters by city, work format, role, experience, salary and automated application runs.">Локальный помощник для откликов на вакансии hh.ru: настройка поиска, ручной логин, фильтры по городу, формату, роли, опыту, зарплате и автоматический запуск откликов.</p>
-                    <dl class="case-list">
-                        <div><dt>Задача</dt><dd>Ускорить регулярные отклики без хранения чужих аккаунтов, паролей или резюме в проекте.</dd></div>
-                        <div><dt>Сделано</dt><dd>Меню настройки, ручной login в браузере, поиск по справочникам hh.ru, лимиты запуска, исключающие слова, сопроводительное письмо и отклик по URL.</dd></div>
-                        <div><dt>Стек</dt><dd>Python, Playwright, hh.ru API, PowerShell scripts</dd></div>
-                    </dl>
-                    <div class="project-actions"><a class="btn" href="https://github.com/sniper541/Search_HH" target="_blank" rel="noreferrer" data-ru="Открыть GitHub" data-en="Open GitHub">Открыть GitHub</a></div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <img class="project-image-contain wb-print-image" src="img/wb-print-card.webp?v=1" alt="Интерфейс Wb_print для печати этикеток Wildberries" loading="lazy" decoding="async">
-                <div>
-                    <span class="tag">Desktop automation</span>
-                    <h2>Wb_print</h2>
-                    <p data-ru="Windows-программа для быстрой печати этикеток и штрихкодов Wildberries из .docx-файлов: выбор товара, выбор штрихкода, количество копий и отправка на печать через Microsoft Word." data-en="Windows app for fast Wildberries label and barcode printing from .docx files: product selection, barcode selection, copy count and printing through Microsoft Word.">Windows-программа для быстрой печати этикеток и штрихкодов Wildberries из .docx-файлов: выбор товара, выбор штрихкода, количество копий и отправка на печать через Microsoft Word.</p>
-                    <dl class="case-list">
-                        <div><dt>Задача</dt><dd>Упростить ручную печать WB-этикеток, когда товары лежат в папках, а штрихкоды хранятся отдельными .docx-файлами.</dd></div>
-                        <div><dt>Сделано</dt><dd>GUI для выбора папки, товара, файла штрихкода и количества этикеток; печать выполняется через Word COM.</dd></div>
-                        <div><dt>Стек</dt><dd>Python, CustomTkinter, pywin32, Microsoft Word COM, PyInstaller</dd></div>
-                    </dl>
-                    <div class="project-actions"><a class="btn" href="https://github.com/sniper541/Wb_print" target="_blank" rel="noreferrer" data-ru="Открыть GitHub" data-en="Open GitHub">Открыть GitHub</a></div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <img src="img/dacha-home-card.webp?v=1" alt="Актуальный скрин сайта Любимая дача" loading="lazy" decoding="async">
-                <div>
-                    <span class="tag">Public website</span>
-                    <h2 data-ru="Любимая дача" data-en="Lyubimaya Dacha">Любимая дача</h2>
-                    <p data-ru="Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, WebP-галереи, информация о заезде/выезде, FAQ, отзывы и WhatsApp-бронирование." data-en="Public responsive website for guest houses in Adygea: modern hero, WebP galleries, check-in/check-out info, FAQ, reviews and WhatsApp booking.">Публичный адаптивный сайт гостевых домиков в Адыгее: современный первый экран, WebP-галереи, информация о заезде/выезде, FAQ, отзывы и WhatsApp-бронирование.</p>
-                    <dl class="case-list">
-                        <div><dt>Сделано</dt><dd>Редизайн, адаптив, оптимизация изображений, чистая структура лендинга.</dd></div>
-                        <div><dt>Стек</dt><dd>HTML, CSS, JavaScript, Swiper, nginx, HTTPS</dd></div>
-                    </dl>
-                    <a class="btn" href="https://dacha.sniper541.com/" target="_blank" rel="noreferrer" data-ru="Открыть сайт" data-en="Open website">Открыть сайт</a>
-                </div>
-            </article>
-        </section>
-    </main>
-
-    <script>
-        const languageSwitch = document.querySelector('#languageSwitch');
-        const translated = document.querySelectorAll('[data-ru][data-en]');
-
-        function setLanguage(lang) {
-            translated.forEach((node) => {
-                node.innerHTML = node.dataset[lang] || node.innerHTML;
-            });
-            document.documentElement.lang = lang;
-            localStorage.setItem('resumeLanguage', lang);
-            languageSwitch.checked = lang === 'en';
-        }
-
-        languageSwitch.addEventListener('change', () => setLanguage(languageSwitch.checked ? 'en' : 'ru'));
-        setLanguage(localStorage.getItem('resumeLanguage') || 'ru');
-    </script>
-</body>
-</html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Проекты — Михаил Талызин</title>
+<meta name="description" content="Проекты Михаила Талызина: FinLab, RKF Service, панель управления сервером, Telegram-бот, Wb_print и сайт Любимая дача. DevOps, автоматизация и web-продукты.">
+<link rel="stylesheet" href="../fonts/portfolio-type.css"><link rel="stylesheet" href="../style.css?v=14"><link rel="stylesheet" href="style.css?v=14"></head>
+<body><a class="skip-link" href="#projects" data-ru="К проектам" data-en="Skip to projects">К проектам</a>
+<header class="topbar"><span class="brand">Mikhail Talyzin</span><nav class="topnav" aria-label="Навигация"><a href="/#profile" data-ru="Профиль" data-en="Profile">Профиль</a><a href="/#work" data-ru="Опыт" data-en="Experience">Опыт</a><a href="/#skills" data-ru="Навыки" data-en="Skills">Навыки</a><a href="/projects/" class="is-current" aria-current="page" data-ru="Проекты" data-en="Projects">Проекты</a><a href="/resume.pdf">PDF</a></nav><label class="language-toggle" aria-label="Переключить язык"><span>RU</span><input id="languageSwitch" type="checkbox"><i></i><span>EN</span></label></header>
+<main><section class="projects-intro"><h1  data-ru="Проекты" data-en="Projects">Проекты</h1><p  data-ru="DevOps-платформы, автоматизация и web-продукты. От инфраструктуры до инструментов для повседневных задач." data-en="DevOps platforms, automation and web products. From infrastructure to tools for everyday tasks.">DevOps-платформы, автоматизация и web-продукты. От инфраструктуры до инструментов для повседневных задач.</p></section>
+<section class="project-grid" id="projects" aria-label="Список проектов"><article class="project-card" id="finlab">
+<a class="project-media" href="img/finlab-preview.webp" data-label-ru="Открыть изображение: FinLab" data-label-en="Open image: FinLab" aria-label="Открыть изображение: FinLab"><img src="img/finlab-preview.webp" alt="FinLab" data-alt-ru="FinLab" data-alt-en="FinLab" width="1600" height="1000" loading="eager" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="FinLab" data-en="FinLab">FinLab</h2><p class="project-kind" data-ru="Production-like платформа" data-en="Production-like platform">Production-like платформа</p></div><p class="project-description" data-ru="Сервис личных финансов с Telegram-интеграцией и аналитикой. Собственная end-to-end DevOps-платформа: от инфраструктуры до безопасной поставки и observability." data-en="Personal finance service with Telegram integration and analytics. My own end-to-end DevOps platform, from infrastructure to secure delivery and observability.">Сервис личных финансов с Telegram-интеграцией и аналитикой. Собственная end-to-end DevOps-платформа: от инфраструктуры до безопасной поставки и observability.</p><p class="project-stack">Kubernetes · ArgoCD · Vault · Kafka · PostgreSQL</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="Учет операций, баланс, история, категории и отчёты; Telegram для ввода, web-интерфейс для обзора финансов." data-en="Transactions, balance, history, categories and reports; Telegram for input and a web interface for financial overview.">Учет операций, баланс, история, категории и отчёты; Telegram для ввода, web-интерфейс для обзора финансов.</li><li  data-ru="K3s, Helm, GitOps и GitHub Actions; инфраструктурная практика с Terraform, Ansible и AWS." data-en="K3s, Helm, GitOps and GitHub Actions; infrastructure practice with Terraform, Ansible and AWS.">K3s, Helm, GitOps и GitHub Actions; инфраструктурная практика с Terraform, Ansible и AWS.</li><li  data-ru="Keycloak и OIDC/OAuth2, Vault и TLS; DevSecOps с Trivy, Gitleaks и SBOM. Метрики и логи: Prometheus, Grafana, Loki и Alertmanager." data-en="Keycloak and OIDC/OAuth2, Vault and TLS; DevSecOps with Trivy, Gitleaks and SBOM. Metrics and logs with Prometheus, Grafana, Loki and Alertmanager.">Keycloak и OIDC/OAuth2, Vault и TLS; DevSecOps с Trivy, Gitleaks и SBOM. Метрики и логи: Prometheus, Grafana, Loki и Alertmanager.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/finlab-preview.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><a class="btn" href="https://github.com/sniper541/homelab-finops" target="_blank" rel="noreferrer" data-ru="GitHub" data-en="GitHub">GitHub</a></div></div></article>
+<article class="project-card" id="rkf">
+<a class="project-media" href="img/rkf-preview.webp" data-label-ru="Открыть изображение: RKF Service" data-label-en="Open image: RKF Service" aria-label="Открыть изображение: RKF Service"><img src="img/rkf-preview.webp" alt="RKF Service" data-alt-ru="RKF Service" data-alt-en="RKF Service" width="1600" height="1000" loading="eager" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="RKF Service" data-en="RKF Service">RKF Service</h2><p class="project-kind" data-ru="DevOps-автоматизация" data-en="DevOps automation">DevOps-автоматизация</p></div><p class="project-description" data-ru="DevOps-панель для управления тремя серверами: актуальность WAR-файлов, состояние Tomcat и системные метрики. Обновления и перезапуски через TeamCity." data-en="DevOps panel for three servers: WAR artifact freshness, Tomcat health and system metrics. Updates and restarts through TeamCity.">DevOps-панель для управления тремя серверами: актуальность WAR-файлов, состояние Tomcat и системные метрики. Обновления и перезапуски через TeamCity.</p><p class="project-stack">Python · Flask · TeamCity · Tomcat · PostgreSQL</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="Запуск TeamCity jobs с отложенным выполнением, отменой и уведомлениями." data-en="TeamCity job execution with scheduling, cancellation and notifications.">Запуск TeamCity jobs с отложенным выполнением, отменой и уведомлениями.</li><li  data-ru="Журнал действий, диагностика серверов и админ-панель." data-en="Action log, server diagnostics and an admin panel.">Журнал действий, диагностика серверов и админ-панель.</li><li  data-ru="Полный стек: Python, Flask, REST API, PHP, JavaScript, TeamCity, Linux, Angie, Tomcat, PostgreSQL, Bash." data-en="Full stack: Python, Flask, REST API, PHP, JavaScript, TeamCity, Linux, Angie, Tomcat, PostgreSQL, Bash.">Полный стек: Python, Flask, REST API, PHP, JavaScript, TeamCity, Linux, Angie, Tomcat, PostgreSQL, Bash.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/rkf-preview.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><span class="project-status" data-ru="Внутренняя панель" data-en="Internal panel">Внутренняя панель</span></div></div></article>
+<article class="project-card" id="dacha">
+<a class="project-media" href="img/dacha-preview.webp" data-label-ru="Открыть изображение: Любимая дача" data-label-en="Open image: Lyubimaya Dacha" aria-label="Открыть изображение: Любимая дача"><img src="img/dacha-preview.webp" alt="Любимая дача" data-alt-ru="Любимая дача" data-alt-en="Lyubimaya Dacha" width="1600" height="1000" loading="lazy" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="Любимая дача" data-en="Lyubimaya Dacha">Любимая дача</h2><p class="project-kind" data-ru="Публичный сайт" data-en="Public website">Публичный сайт</p></div><p class="project-description" data-ru="Адаптивный сайт гостевых домиков в Адыгее: галереи, удобства, отзывы, FAQ и контакты. Знакомство с местом и бронирование через WhatsApp." data-en="Responsive guest-house website in Adygea: galleries, amenities, reviews, FAQ and contacts. Explore the location and book via WhatsApp.">Адаптивный сайт гостевых домиков в Адыгее: галереи, удобства, отзывы, FAQ и контакты. Знакомство с местом и бронирование через WhatsApp.</p><p class="project-stack">HTML · CSS · JavaScript · Swiper · Nginx</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="Редизайн, мобильная версия, WebP-галереи и оптимизация изображений." data-en="Redesign, mobile layout, WebP galleries and image optimization.">Редизайн, мобильная версия, WebP-галереи и оптимизация изображений.</li><li  data-ru="Информация о заезде и выезде, FAQ, отзывы и WhatsApp-бронирование. HTTPS на Nginx." data-en="Check-in/check-out information, FAQ, reviews and WhatsApp booking. HTTPS on Nginx.">Информация о заезде и выезде, FAQ, отзывы и WhatsApp-бронирование. HTTPS на Nginx.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/dacha-preview.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><a class="btn" href="https://dacha.sniper541.com/" target="_blank" rel="noreferrer" data-ru="Открыть сайт" data-en="Open website">Открыть сайт</a></div></div></article>
+<article class="project-card" id="server-panel">
+<a class="project-media" href="img/server-panel.webp" data-label-ru="Открыть изображение: Панель управления сервером" data-label-en="Open image: Server control panel" aria-label="Открыть изображение: Панель управления сервером"><img src="img/server-panel.webp" alt="Панель управления сервером" data-alt-ru="Панель управления сервером" data-alt-en="Server control panel" width="1600" height="1000" loading="lazy" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="Панель управления сервером" data-en="Server control panel">Панель управления сервером</h2><p class="project-kind" data-ru="Инфраструктура" data-en="Infrastructure">Инфраструктура</p></div><p class="project-description" data-ru="Единый интерфейс для личной инфраструктуры: проекты, Git, systemd-сервисы, web-сервер и Telegram-боты. Повседневные операции без ручного SSH на каждый проект." data-en="A single interface for personal infrastructure: projects, Git, systemd services, web server and Telegram bots. Daily operations without manual SSH into each project.">Единый интерфейс для личной инфраструктуры: проекты, Git, systemd-сервисы, web-сервер и Telegram-боты. Повседневные операции без ручного SSH на каждый проект.</p><p class="project-stack">PHP · JavaScript · Linux · systemd · Nginx</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="Разрешённый список действий и CSRF-защита; Git status/push, состояние, перезапуск и логи сервисов." data-en="Allowlisted actions and CSRF protection; Git status/push, service health, restarts and logs.">Разрешённый список действий и CSRF-защита; Git status/push, состояние, перезапуск и логи сервисов.</li><li  data-ru="Инструменты Nginx/PHP-FPM и web-меню Telegram-ботов." data-en="Nginx/PHP-FPM tools and Telegram bot web menus.">Инструменты Nginx/PHP-FPM и web-меню Telegram-ботов.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/server-panel.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><span class="project-status" data-ru="Приватный код" data-en="Private code">Приватный код</span></div></div></article>
+<article class="project-card" id="translite">
+<a class="project-media" href="img/translite-presentation.webp" data-label-ru="Открыть изображение: translite bot" data-label-en="Open image: translite bot" aria-label="Открыть изображение: translite bot"><img src="img/translite-presentation.webp" alt="translite bot" data-alt-ru="translite bot" data-alt-en="translite bot" width="1600" height="1000" loading="lazy" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="translite bot" data-en="translite bot">translite bot</h2><p class="project-kind" data-ru="Telegram-бот" data-en="Telegram bot">Telegram-бот</p></div><p class="project-description" data-ru="Бот для повседневных задач и обучения: перевод текста, скачивание видео и публикаций, подготовка к DevOps-собеседованиям." data-en="A bot for daily tasks and learning: text translation, video and post downloads, and DevOps interview preparation.">Бот для повседневных задач и обучения: перевод текста, скачивание видео и публикаций, подготовка к DevOps-собеседованиям.</p><p class="project-stack">Python · Telegram Bot API</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="Перевод RU ↔ EN, скачивание YouTube/Shorts/Reels и DevOps quiz." data-en="RU ↔ EN translation, YouTube/Shorts/Reels downloads and a DevOps quiz.">Перевод RU ↔ EN, скачивание YouTube/Shorts/Reels и DevOps quiz.</li><li  data-ru="Python, Telegram Bot API и вспомогательные инструменты скачивания." data-en="Python, Telegram Bot API and download helpers.">Python, Telegram Bot API и вспомогательные инструменты скачивания.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/translite-presentation.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><span class="project-status" data-ru="Приватный бот" data-en="Private bot">Приватный бот</span></div></div></article>
+<article class="project-card" id="wb-print">
+<a class="project-media" href="img/wb-print-presentation.webp" data-label-ru="Открыть изображение: Wb_print" data-label-en="Open image: Wb_print" aria-label="Открыть изображение: Wb_print"><img src="img/wb-print-presentation.webp" alt="Wb_print" data-alt-ru="Wb_print" data-alt-en="Wb_print" width="1600" height="1000" loading="lazy" decoding="async"></a>
+<div class="project-body"><div class="project-heading"><h2  data-ru="Wb_print" data-en="Wb_print">Wb_print</h2><p class="project-kind" data-ru="Desktop-автоматизация" data-en="Desktop automation">Desktop-автоматизация</p></div><p class="project-description" data-ru="Windows-программа для печати этикеток и штрихкодов Wildberries из DOCX. Выбор товара, файла и количества копий — в одном интерфейсе." data-en="A Windows application for printing Wildberries labels and barcodes from DOCX. Select the product, file and copy count in one interface.">Windows-программа для печати этикеток и штрихкодов Wildberries из DOCX. Выбор товара, файла и количества копий — в одном интерфейсе.</p><p class="project-stack">Python · CustomTkinter · Word COM</p><details class="project-details"><summary  data-ru="Подробнее" data-en="Details">Подробнее</summary><ul><li  data-ru="GUI для выбора папки, товара, штрихкода и количества этикеток. Печать выполняется через Microsoft Word COM." data-en="GUI for selecting the folder, product, barcode and label count. Printing runs through Microsoft Word COM.">GUI для выбора папки, товара, штрихкода и количества этикеток. Печать выполняется через Microsoft Word COM.</li><li  data-ru="Python, CustomTkinter, pywin32, Microsoft Word COM, PyInstaller." data-en="Python, CustomTkinter, pywin32, Microsoft Word COM, PyInstaller.">Python, CustomTkinter, pywin32, Microsoft Word COM, PyInstaller.</li></ul></details><div class="project-actions"><a class="preview-link" href="img/wb-print-presentation.webp" data-ru="Открыть превью" data-en="View preview">Открыть превью</a><a class="btn" href="https://github.com/sniper541/Wb_print" target="_blank" rel="noreferrer" data-ru="GitHub" data-en="GitHub">GitHub</a></div></div></article></section>
+<footer class="projects-footer"><a href="/" data-ru="Вернуться к резюме" data-en="Back to resume">Вернуться к резюме</a><a href="https://github.com/sniper541" target="_blank" rel="noreferrer">GitHub</a></footer></main>
+<dialog class="preview-dialog" aria-labelledby="preview-title">
+<div class="preview-toolbar"><h2 id="preview-title"></h2><button class="preview-close" type="button" aria-label="Закрыть превью" data-label-ru="Закрыть превью" data-label-en="Close preview" autofocus><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
+<img class="preview-image" alt="">
+<p class="preview-error" role="alert" hidden data-ru="Не удалось загрузить изображение. Закройте превью и попробуйте ещё раз." data-en="Could not load the image. Close the preview and try again.">Не удалось загрузить изображение. Закройте превью и попробуйте ещё раз.</p>
+</dialog>
+<script>
+const languageSwitch = document.querySelector('#languageSwitch');
+function setLanguage(lang) {
+  document.querySelectorAll('[data-ru][data-en]').forEach(node => node.textContent = node.dataset[lang]);
+  document.querySelectorAll('[data-label-ru]').forEach(node => node.setAttribute('aria-label', node.dataset[lang === 'en' ? 'labelEn' : 'labelRu']));
+  document.querySelectorAll('[data-alt-ru]').forEach(node => node.alt = node.dataset[lang === 'en' ? 'altEn' : 'altRu']);
+  document.documentElement.lang = lang;
+  document.title = lang === 'en' ? 'Projects — Mikhail Talyzin' : 'Проекты — Михаил Талызин';
+  document.querySelector('.topnav').setAttribute('aria-label', lang === 'en' ? 'Navigation' : 'Навигация');
+  document.querySelector('.project-grid').setAttribute('aria-label', lang === 'en' ? 'Projects' : 'Список проектов');
+  languageSwitch.setAttribute('aria-label', lang === 'en' ? 'Switch to Russian' : 'Переключить на английский');
+  languageSwitch.checked = lang === 'en';
+  try { localStorage.setItem('resumeLanguage', lang); } catch {}
+}
+languageSwitch.addEventListener('change', () => setLanguage(languageSwitch.checked ? 'en' : 'ru'));
+let savedLanguage = 'ru';
+try { savedLanguage = localStorage.getItem('resumeLanguage') || 'ru'; } catch {}
+setLanguage(savedLanguage === 'en' ? 'en' : 'ru');
+const preview = document.querySelector('.preview-dialog');
+const previewImage = preview.querySelector('.preview-image');
+const previewTitle = preview.querySelector('#preview-title');
+const previewError = preview.querySelector('.preview-error');
+let previewTrigger;
+let previewScroll;
+document.querySelectorAll('.project-media, .preview-link').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    previewTrigger = link;
+    previewScroll = scrollY;
+    const heading = link.closest('.project-card').querySelector('h2');
+    previewTitle.dataset.ru = heading.dataset.ru;
+    previewTitle.dataset.en = heading.dataset.en;
+    previewTitle.textContent = heading.textContent;
+    previewImage.alt = heading.textContent;
+    previewImage.hidden = false;
+    previewError.hidden = true;
+    previewImage.src = link.href;
+    preview.showModal();
+    document.documentElement.classList.add('preview-open');
+  });
+});
+previewImage.addEventListener('error', () => { previewImage.hidden = true; previewError.hidden = false; });
+preview.querySelector('.preview-close').addEventListener('click', () => preview.close());
+preview.addEventListener('click', event => { if (event.target === preview) preview.close(); });
+preview.addEventListener('close', () => {
+  document.documentElement.classList.remove('preview-open');
+  previewTrigger?.focus({preventScroll: true});
+  scrollTo({top: previewScroll, behavior: 'instant'});
+});
+document.addEventListener('keydown', () => document.documentElement.classList.add('keyboard-navigation'), {once: true});
+</script></body></html>
